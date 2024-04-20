@@ -11,10 +11,10 @@ Autenticação de usuários para garantir a segurança e privacidade dos dados.
 
 ## Tecnologias Utilizadas:
 
-### Backend: Desenvolvido em .NET Core, utilizando uma arquitetura MVC para a implementação dos serviços de API RESTful.
-### Frontend: Desenvolvido em React com TypeScript, proporcionando uma interface de usuário dinâmica e responsiva.
-### Banco de Dados: PostgreSQL é utilizado para armazenar as informações das tarefas, usuários e categorias.
-### Orquestração de Contêineres: A aplicação é implantada e gerenciada utilizando o Azure Kubernetes Service (AKS), garantindo escalabilidade e alta disponibilidade.
+* Backend: Desenvolvido em .NET Core, utilizando uma arquitetura MVC para a implementação dos serviços de API RESTful.
+* Frontend: Desenvolvido em React com TypeScript, proporcionando uma interface de usuário dinâmica e responsiva.
+* Banco de Dados: PostgreSQL é utilizado para armazenar as informações das tarefas, usuários e categorias.
+* Orquestração de Contêineres: A aplicação é implantada e gerenciada utilizando o Azure Kubernetes Service (AKS), garantindo escalabilidade e alta disponibilidade.
 
 
 ## Objetivo:
