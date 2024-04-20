@@ -1,10 +1,10 @@
 ## Requisitos Funcionais:
 
-## 1. Cadastro de Usuários:
+### 1. Cadastro de Usuários:
    * Os usuários podem se cadastrar na plataforma inserindo informações como nome, email e senha.
-## 2. Autenticação de Usuários:
+### 2. Autenticação de Usuários:
    * Os usuários podem fazer login na plataforma utilizando suas credenciais cadastradas.
-## 3. Gestão de Tarefas:
+### 3. Gestão de Tarefas:
    * Os usuários podem adicionar novas tarefas ao sistema, especificando o título, descrição e categoria da tarefa.
    * As tarefas podem ser marcadas como concluídas ou não concluídas.
    * Os usuários podem editar as informações das tarefas, incluindo título, descrição e categoria.
