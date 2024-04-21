@@ -3,7 +3,7 @@
   * Descrição: O usuário pode adicionar uma nova tarefa ao sistema, especificando o título, descrição e categoria da tarefa. Após adicionar a tarefa, ela será exibida na lista de tarefas pendentes do usuário.
 ### 2. Editar Tarefa:
   * Ator Primário: Usuário
-  *Descrição: O usuário pode editar uma tarefa existente no sistema, modificando o título, descrição ou categoria da tarefa. Após editar a tarefa, as informações atualizadas serão refletidas na lista de tarefas do usuário.
+  * Descrição: O usuário pode editar uma tarefa existente no sistema, modificando o título, descrição ou categoria da tarefa. Após editar a tarefa, as informações atualizadas serão refletidas na lista de tarefas do usuário.
 ### 3. Marcar Tarefa como Concluída:
   * Ator Primário: Usuário
   * Descrição: O usuário pode marcar uma tarefa como concluída no sistema, indicando que a tarefa foi realizada com sucesso. Após marcar a tarefa como concluída, ela será removida da lista de tarefas pendentes e movida para a lista de tarefas concluídas do usuário.
