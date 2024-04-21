@@ -6,7 +6,7 @@ A API do Sistema de Lista de Tarefas fornece endpoints para gerenciamento de tar
   * Body: { "email": "string", "password": "string" }
   * Response: { "token": "string" }
 
-##Tarefas
+## Tarefas
  ### GET /api/tasks
   * Descrição: Retorna todas as tarefas do usuário autenticado.
   * Authorization: Bearer Token
