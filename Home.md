@@ -15,13 +15,11 @@ Nesta Wiki você encontrará as seguintes documentações do projeto:
   * Lista de endpoints da API, métodos HTTP permitidos, parâmetros aceitos e exemplos de solicitações e respostas.
 ### 6. Documento de Arquitetura de Software:
   * Este documento descreve a arquitetura do software, incluindo os componentes do sistema, suas responsabilidades, as tecnologias utilizadas e as decisões de design tomadas.
-### 7. Descrição dos padrões de projeto utilizados no projeto (MVC, SOLID, TDD) com exemplos de implementação.
-### 8. Documento de Testes:
+### 7. Documento de Testes:
   * Este documento descreve os planos de teste para o sistema, incluindo os casos de teste, os cenários de teste, os critérios de aceitação e os resultados esperados.
-### 9. Processo de Desenvolvimento:
+### 8. Processo de Desenvolvimento:
   * Metodologia de desenvolvimento utilizada, ferramentas de gerenciamento de projetos e fluxo de trabalho.
-### 10. Configuração do Ambiente de Desenvolvimento
+### 9. Configuração do Ambiente de Desenvolvimento
   * Instruções detalhadas sobre como configurar o ambiente de desenvolvimento para contribuir para o projeto.
-### 11. Diagrama de Implantação:
+### 10. Diagrama de Implantação:
   * Este diagrama mostra como os diferentes componentes do sistema serão implantados em um ambiente de produção, incluindo os servidores, os bancos de dados, os contêineres, etc.
-
